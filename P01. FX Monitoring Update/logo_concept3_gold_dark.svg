@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 180" width="100%" height="100%" fill="none">
+  <!-- Concept 3 (Gold Edition): Dark Terminal Mode -->
+  <defs>
+    <linearGradient id="champagneGoldDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3EAD7"/>
+      <stop offset="35%" stop-color="#D4AF37"/>
+      <stop offset="70%" stop-color="#C5A880"/>
+      <stop offset="100%" stop-color="#AA8855"/>
+    </linearGradient>
+
+    <filter id="goldTerminalGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#D4AF37" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Obsidian Slate Background Plate -->
+  <rect width="100%" height="100%" rx="16" fill="#0A0E17"/>
+
+  <g transform="translate(40, 36)">
+
+    <!-- Coordinate Brackets in Glowing Champagne Gold -->
+    <path d="M0 24 L0 4 L20 4" stroke="url(#champagneGoldDark)" stroke-width="2.5" stroke-linecap="square"/>
+    <path d="M0 64 L0 84 L20 84" stroke="url(#champagneGoldDark)" stroke-width="2.5" stroke-linecap="square"/>
+
+    <!-- ==================== BESPOKE ARCHITECTURAL WORDMARK ==================== -->
+    <g transform="translate(36, 6)">
+      <!-- "BEST" in Platinum Ice White -->
+      <text x="0" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="900" letter-spacing="-1.5" fill="#F8FAFC">
+        BEST
+      </text>
+
+      <!-- Precision Financial Datum Line in Gold with Subtle Glow -->
+      <line x1="205" y1="6" x2="205" y2="66" stroke="url(#champagneGoldDark)" stroke-width="3.5" stroke-linecap="round" filter="url(#goldTerminalGlow)"/>
+
+      <!-- "FX" in Sovereign Champagne Gold -->
+      <text x="228" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="800" letter-spacing="1.5" fill="url(#champagneGoldDark)">
+        FX
+      </text>
+
+      <!-- Precision Gold Benchmark Node -->
+      <circle cx="348" cy="20" r="3.5" fill="url(#champagneGoldDark)" filter="url(#goldTerminalGlow)"/>
+
+      <!-- Sub-Hierarchy -->
+      <g transform="translate(2, 84)">
+        <text x="0" y="0" font-family="'JetBrains Mono', 'Plus Jakarta Sans', monospace" 
+              font-size="11.5" font-weight="600" letter-spacing="5.5" fill="#94A3B8">
+          MARKET MONITORING &amp; DATA TERMINAL
+        </text>
+      </g>
+    </g>
+
+    <!-- Closing Coordinate Bracket -->
+    <g transform="translate(636, 0)">
+      <path d="M20 24 L20 4 L0 4" stroke="url(#champagneGoldDark)" stroke-width="2.5" stroke-linecap="square"/>
+      <path d="M20 64 L20 84 L0 84" stroke="url(#champagneGoldDark)" stroke-width="2.5" stroke-linecap="square"/>
+    </g>
+
+  </g>
+</svg>

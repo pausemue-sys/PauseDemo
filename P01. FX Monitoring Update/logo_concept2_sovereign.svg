@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 180" width="100%" height="100%" fill="none">
+  <!-- Concept 2: The Sovereign Seal (Private Wealth & Hedge Fund Authority) -->
+  <defs>
+    <!-- Brushed Champagne Gold Gradients -->
+    <linearGradient id="champagneGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2D4B7"/>
+      <stop offset="40%" stop-color="#C5A880"/>
+      <stop offset="70%" stop-color="#AA8855"/>
+      <stop offset="100%" stop-color="#C5A880"/>
+    </linearGradient>
+
+    <linearGradient id="goldRing" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9C7944"/>
+      <stop offset="50%" stop-color="#D4C09B"/>
+      <stop offset="100%" stop-color="#AA8855"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(36, 30)">
+    
+    <!-- ==================== ICON: THE SOVEREIGN CREST ==================== -->
+    <g transform="translate(10, 2)">
+      <!-- Outer Hairline Circle -->
+      <circle cx="58" cy="58" r="56" stroke="url(#goldRing)" stroke-width="1.5" opacity="0.85"/>
+      
+      <!-- Inner Thin Inset Circle -->
+      <circle cx="58" cy="58" r="50" stroke="url(#champagneGold)" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.6"/>
+
+      <!-- Cardinal Compass / Meridian Accents (Sovereignty & Market Direction) -->
+      <circle cx="58" cy="2" r="2" fill="url(#champagneGold)"/>
+      <circle cx="58" cy="114" r="2" fill="url(#champagneGold)"/>
+      <circle cx="2" cy="58" r="2" fill="url(#champagneGold)"/>
+      <circle cx="114" cy="58" r="2" fill="url(#champagneGold)"/>
+
+      <!-- Monogram 'B' Interlocking with Subtle 'FX' Geometry -->
+      <!-- Monogram Stem with Serifs -->
+      <path d="M40 28 L40 88 M34 28 L48 28 M34 88 L52 88" 
+            stroke="url(#champagneGold)" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Upper Loop of B -->
+      <path d="M42 28 C64 28, 72 38, 72 46 C72 56, 62 58, 42 58" 
+            stroke="url(#champagneGold)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+      <!-- Lower Loop of B extending into dynamic exchange baseline -->
+      <path d="M42 58 C66 58, 76 68, 76 78 C76 88, 64 88, 44 88" 
+            stroke="url(#champagneGold)" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+      <!-- Subtle Cross-Diagonal: The 'X' Interlock Axis -->
+      <line x1="64" y1="48" x2="82" y2="84" stroke="url(#champagneGold)" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+      <line x1="82" y1="48" x2="64" y2="84" stroke="url(#champagneGold)" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+    </g>
+
+    <!-- ==================== TYPOGRAPHY: CLASSIC PRESTIGE SERIF ==================== -->
+    <g transform="translate(176, 18)">
+      <!-- BEST -->
+      <text x="0" y="54" font-family="'Cinzel', 'Playfair Display', 'Georgia', serif" 
+            font-size="52" font-weight="700" letter-spacing="4.5" fill="#0B0F19">
+        BEST
+      </text>
+
+      <!-- FX (Champagne Gold Emphasis) -->
+      <text x="215" y="54" font-family="'Cinzel', 'Playfair Display', 'Georgia', serif" 
+            font-size="52" font-weight="700" letter-spacing="5" fill="url(#champagneGold)">
+        FX
+      </text>
+
+      <!-- Delicate Sovereign Divider -->
+      <line x1="2" y1="72" x2="330" y2="72" stroke="url(#champagneGold)" stroke-width="1" opacity="0.7"/>
+
+      <!-- Prestige Subtitle -->
+      <text x="4" y="92" font-family="'Cinzel', 'Playfair Display', 'Georgia', serif" 
+            font-size="11" font-weight="600" letter-spacing="7" fill="#64748B">
+        GLOBAL CURRENCY INTELLIGENCE
+      </text>
+    </g>
+
+  </g>
+</svg>

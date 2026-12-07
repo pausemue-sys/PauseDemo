@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="100%" height="100%" fill="none">
+  <!-- Concept 3: The Architectural Wordmark (Bloomberg / S&P Global Corporate Standard) -->
+  <g transform="translate(40, 36)">
+
+    <!-- Framing Coordinate Anchor (Terminal Grid Mark) -->
+    <path d="M0 24 L0 4 L20 4" stroke="#0F172A" stroke-width="3" stroke-linecap="square"/>
+    <path d="M0 64 L0 84 L20 84" stroke="#0F172A" stroke-width="3" stroke-linecap="square"/>
+
+    <!-- ==================== BESPOKE ARCHITECTURAL WORDMARK ==================== -->
+    <g transform="translate(36, 6)">
+      <!-- "BEST" -->
+      <text x="0" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="900" letter-spacing="-1.5" fill="#0F172A">
+        BEST
+      </text>
+
+      <!-- Precision Financial Datum Line -->
+      <line x1="205" y1="6" x2="205" y2="66" stroke="#1E40AF" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- "FX" -->
+      <text x="228" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="800" letter-spacing="1.5" fill="#1E40AF">
+        FX
+      </text>
+
+      <!-- Sub-Hierarchy / System Baseline -->
+      <g transform="translate(2, 84)">
+        <text x="0" y="0" font-family="'JetBrains Mono', 'Plus Jakarta Sans', monospace" 
+              font-size="11.5" font-weight="600" letter-spacing="5.5" fill="#64748B">
+          MARKET MONITORING &amp; DATA TERMINAL
+        </text>
+      </g>
+    </g>
+
+    <!-- Closing Coordinate Anchor -->
+    <g transform="translate(620, 0)">
+      <path d="M20 24 L20 4 L0 4" stroke="#0F172A" stroke-width="3" stroke-linecap="square"/>
+      <path d="M20 64 L20 84 L0 84" stroke="#0F172A" stroke-width="3" stroke-linecap="square"/>
+    </g>
+
+  </g>
+</svg>

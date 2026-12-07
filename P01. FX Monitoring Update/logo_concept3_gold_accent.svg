@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 180" width="100%" height="100%" fill="none">
+  <!-- Concept 3 (Gold Edition): Variant 3.2 - Understated Gold Datum & Brackets (Discreet Luxury) -->
+  <defs>
+    <linearGradient id="warmGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2D4B7"/>
+      <stop offset="40%" stop-color="#C5A880"/>
+      <stop offset="100%" stop-color="#9C7944"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(40, 36)">
+
+    <!-- Framing Coordinate Brackets in Burnished Gold -->
+    <path d="M0 24 L0 4 L20 4" stroke="url(#warmGoldGrad)" stroke-width="2.5" stroke-linecap="square"/>
+    <path d="M0 64 L0 84 L20 84" stroke="url(#warmGoldGrad)" stroke-width="2.5" stroke-linecap="square"/>
+
+    <!-- ==================== BESPOKE ARCHITECTURAL WORDMARK ==================== -->
+    <g transform="translate(36, 6)">
+      <!-- "BEST" in Deep Banking Slate -->
+      <text x="0" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="900" letter-spacing="-1.5" fill="#0A1E34">
+        BEST
+      </text>
+
+      <!-- Precision Financial Datum Line in Gold -->
+      <line x1="205" y1="6" x2="205" y2="66" stroke="url(#warmGoldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- "FX" in Deep Banking Slate (Matching BEST for clean institutional symmetry) -->
+      <text x="228" y="58" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" 
+            font-size="64" font-weight="900" letter-spacing="1.5" fill="#0A1E34">
+        FX
+      </text>
+
+      <!-- Precision Gold Benchmark Node -->
+      <circle cx="348" cy="20" r="3.5" fill="url(#warmGoldGrad)"/>
+
+      <!-- Sub-Hierarchy -->
+      <g transform="translate(2, 84)">
+        <polygon points="0,0 5,3 5,7 0,10" fill="url(#warmGoldGrad)"/>
+        <text x="14" y="0" font-family="'JetBrains Mono', 'Plus Jakarta Sans', monospace" 
+              font-size="11.5" font-weight="600" letter-spacing="5.5" fill="#64748B">
+          MARKET MONITORING &amp; DATA TERMINAL
+        </text>
+      </g>
+    </g>
+
+    <!-- Closing Coordinate Bracket -->
+    <g transform="translate(636, 0)">
+      <path d="M20 24 L20 4 L0 4" stroke="url(#warmGoldGrad)" stroke-width="2.5" stroke-linecap="square"/>
+      <path d="M20 64 L20 84 L0 84" stroke="url(#warmGoldGrad)" stroke-width="2.5" stroke-linecap="square"/>
+    </g>
+
+  </g>
+</svg>

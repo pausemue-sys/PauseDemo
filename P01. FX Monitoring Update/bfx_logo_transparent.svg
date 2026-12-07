@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Premium Champagne Gold Gradient -->
+    <linearGradient id="bfxGoldTrans" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EADBBE"/>
+      <stop offset="50%" stop-color="#C5A880"/>
+      <stop offset="100%" stop-color="#B28F60"/>
+    </linearGradient>
+
+    <!-- Warm Gold for Text/Letterforms -->
+    <linearGradient id="bfxTextTrans" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDE2CA"/>
+      <stop offset="50%" stop-color="#DFC8A6"/>
+      <stop offset="100%" stop-color="#CEB189"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== ARCHITECTURAL CORNER BRACKETS ==================== -->
+  <g>
+    <!-- Top-Left Bracket -->
+    <path d="M 64 146 L 64 64 L 146 64" 
+          stroke="url(#bfxGoldTrans)" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+
+    <!-- Top-Right Bracket -->
+    <path d="M 448 146 L 448 64 L 366 64" 
+          stroke="url(#bfxGoldTrans)" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+
+    <!-- Bottom-Left Bracket -->
+    <path d="M 64 366 L 64 448 L 146 448" 
+          stroke="url(#bfxGoldTrans)" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+
+    <!-- Bottom-Right Bracket -->
+    <path d="M 448 366 L 448 448 L 366 448" 
+          stroke="url(#bfxGoldTrans)" stroke-width="14" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+  </g>
+
+  <!-- ==================== OUTLINED BFX LETTERFORMS ==================== -->
+  <g fill="url(#bfxTextTrans)">
+    <!-- Letter 'B' -->
+    <path d="M 114 190 L 176 190 C 193 190 204 198 204 213 C 204 223 197 231 187 234 C 199 238 207 247 207 262 C 207 279 193 290 174 290 L 114 290 Z M 143 214 L 143 230 L 171 230 C 176 230 180 227 180 222 C 180 217 176 214 171 214 Z M 143 250 L 143 266 L 173 266 C 178 266 183 263 183 258 C 183 253 178 250 173 250 Z"/>
+
+    <!-- Letter 'F' -->
+    <path d="M 224 190 L 292 190 L 292 214 L 253 214 L 253 234 L 288 234 L 288 258 L 253 258 L 253 290 L 224 290 Z"/>
+
+    <!-- Letter 'X' -->
+    <path d="M 308 190 L 338 190 L 358 226 L 378 190 L 408 190 L 373 240 L 408 290 L 378 290 L 358 254 L 338 290 L 308 290 L 343 240 Z"/>
+  </g>
+</svg>

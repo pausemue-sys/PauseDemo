@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Best FX — Concept 3 (Gold Edition) Architectural Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070A0F;
+      --card-bg: #0D121D;
+      --card-border: #1E2738;
+      --text-main: #F8FAFC;
+      --text-muted: #94A3B8;
+      --gold-main: #C5A880;
+      --gold-light: #E2D4B7;
+      --gold-dark: #9C7944;
+      --obsidian: #0B0F19;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding-bottom: 100px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding: 64px 0 40px;
+      border-bottom: 1px solid var(--card-border);
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: rgba(197, 168, 128, 0.12);
+      border: 1px solid rgba(197, 168, 128, 0.35);
+      color: #E2D4B7;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 40px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+    h1 span {
+      background: linear-gradient(135deg, #F3EAD7 0%, #C5A880 50%, #9C7944 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Comparison Grid */
+    .variants-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      margin-top: 48px;
+    }
+
+    .variant-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 24px 48px -18px rgba(0,0,0,0.6);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .variant-card:hover {
+      border-color: rgba(197, 168, 128, 0.4);
+      transform: translateY(-2px);
+    }
+
+    .card-top {
+      padding: 20px 28px;
+      border-bottom: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255,255,255,0.02);
+    }
+    .variant-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #F8FAFC;
+    }
+    .variant-pill {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 4px 12px;
+      border-radius: 4px;
+      background: rgba(197, 168, 128, 0.15);
+      color: #E2D4B7;
+    }
+
+    /* Stage */
+    .stage {
+      padding: 50px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 200px;
+      background: #FFFFFF;
+      position: relative;
+    }
+    .stage.dark-stage {
+      background: #060910;
+    }
+    .stage-label {
+      position: absolute;
+      top: 12px;
+      left: 18px;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #94A3B8;
+    }
+
+    .logo-img {
+      max-width: 90%;
+      height: auto;
+      max-height: 120px;
+    }
+
+    .card-meta {
+      padding: 24px 28px;
+      border-top: 1px solid var(--card-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.25);
+    }
+    .meta-text {
+      font-size: 14.5px;
+      color: #CBD5E1;
+    }
+    .swatches {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .swatch {
+      width: 26px;
+      height: 26px;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    /* Icon Scale & Avatar Suite */
+    .suite-section {
+      margin-top: 60px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 36px;
+    }
+    .suite-head h2 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .suite-head p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+      margin-bottom: 28px;
+    }
+
+    .icons-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 900px) {
+      .icons-row { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    .icon-box {
+      background: rgba(0,0,0,0.35);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 14px;
+    }
+    .icon-box span {
+      font-size: 13px;
+      font-weight: 600;
+      color: #CBD5E1;
+    }
+
+    /* Live Navbar Mockup */
+    .mockup-wrap {
+      margin-top: 36px;
+      background: #FFFFFF;
+      border-radius: 12px;
+      border: 1px solid #E2E8F0;
+      overflow: hidden;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.18);
+    }
+    .mock-topbar {
+      background: #F8FAFC;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1px solid #E2E8F0;
+    }
+    .mock-dots { display: flex; gap: 6px; }
+    .mock-dot { width: 10px; height: 10px; border-radius: 50%; }
+    .dot-r { background: #EF4444; }
+    .dot-y { background: #F59E0B; }
+    .dot-g { background: #10B981; }
+    .mock-url {
+      background: #FFFFFF;
+      padding: 4px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #64748B;
+      font-family: 'JetBrains Mono', monospace;
+      margin-left: 12px;
+      flex: 1;
+      max-width: 420px;
+      border: 1px solid #E2E8F0;
+    }
+    .mock-nav {
+      height: 68px;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #E2E8F0;
+      background: #FFFFFF;
+    }
+    .mock-links {
+      display: flex;
+      gap: 28px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #334155;
+    }
+    .mock-cta {
+      background: #0B0F19;
+      color: #E2D4B7;
+      border: 1px solid #C5A880;
+      padding: 9px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Concept 3 — Architectural Gold Suite</div>
+      <h1>Refined Gold Identity for <span>Best FX</span></h1>
+      <p class="subtitle">Bespoke typographic discipline paired with Champagne &amp; Burnished Brass Gold accents for an authoritative financial terminal aesthetic.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="variants-grid">
+
+      <!-- ================= OPTION 3A ================= -->
+      <div class="variant-card">
+        <div class="card-top">
+          <div class="variant-title">Option 3A: Executive Champagne Gold (Recommended)</div>
+          <div class="variant-pill">Primary Choice</div>
+        </div>
+
+        <div class="stage">
+          <span class="stage-label">Light Background Master</span>
+          <img src="logo_concept3_gold.svg" alt="Option 3A: Gold Edition" class="logo-img">
+        </div>
+
+        <div class="card-meta">
+          <div class="meta-text">
+            <strong>Balancing Power &amp; Prestige:</strong> "BEST" is anchored in deep Monolith Slate (`#0B0F19`), while "FX", the precision vertical datum line, and coordinate framing brackets are illuminated in brushed Champagne Gold (`#C5A880`).
+          </div>
+          <div class="swatches">
+            <div class="swatch" style="background: #0B0F19;" title="Monolith Slate"></div>
+            <div class="swatch" style="background: #C5A880;" title="Champagne Gold"></div>
+            <div class="swatch" style="background: #64748B;" title="Terminal Slate"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= OPTION 3B ================= -->
+      <div class="variant-card">
+        <div class="card-top">
+          <div class="variant-title">Option 3B: Understated Gold Accents (Discreet Swiss Luxury)</div>
+          <div class="variant-pill">Subtle Touch</div>
+        </div>
+
+        <div class="stage">
+          <span class="stage-label">Light Background Master</span>
+          <img src="logo_concept3_gold_accent.svg" alt="Option 3B: Subtle Accent" class="logo-img">
+        </div>
+
+        <div class="card-meta">
+          <div class="meta-text">
+            <strong>Understated Discretion:</strong> Both "BEST" and "FX" are grounded in unified banking slate, with the gold reserved exclusively for the architectural datum line, coordinate corner brackets, and terminal subline arrow.
+          </div>
+          <div class="swatches">
+            <div class="swatch" style="background: #0A1E34;" title="Deep Banking Slate"></div>
+            <div class="swatch" style="background: #C5A880;" title="Warm Brushed Gold"></div>
+            <div class="swatch" style="background: #64748B;" title="Terminal Slate"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= OPTION 3C (DARK MODE) ================= -->
+      <div class="variant-card">
+        <div class="card-top">
+          <div class="variant-title">Option 3C: Dark Terminal Edition (Trading &amp; Dark UI)</div>
+          <div class="variant-pill">Dark Mode</div>
+        </div>
+
+        <div class="stage dark-stage">
+          <span class="stage-label" style="color: #64748B;">Dark Background Master</span>
+          <img src="logo_concept3_gold_dark.svg" alt="Option 3C: Dark Terminal" class="logo-img">
+        </div>
+
+        <div class="card-meta">
+          <div class="meta-text">
+            <strong>Terminal Night Mode:</strong> Built for dark dashboard interfaces, Bloomberg-style terminals, and executive night viewing. Platinum Ice White text paired with glowing gold datums.
+          </div>
+          <div class="swatches">
+            <div class="swatch" style="background: #0A0E17;" title="Obsidian Night"></div>
+            <div class="swatch" style="background: #F8FAFC;" title="Platinum White"></div>
+            <div class="swatch" style="background: #D4AF37;" title="Luminous Gold"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ================= SCALABILITY / AVATARS ================= -->
+    <div class="suite-section">
+      <div class="suite-head">
+        <h2>App Icons, LINE Official Account &amp; Favicons</h2>
+        <p>Architectural compact marks adapted for your LINE Official Account profile, mobile alerts, and browser favicon.</p>
+      </div>
+
+      <div class="icons-row">
+        <!-- Squircle 1 -->
+        <div class="icon-box">
+          <span>Dark Squircle (LINE / App)</span>
+          <svg width="84" height="84" viewBox="0 0 100 100">
+            <rect width="100" height="100" rx="22" fill="#0B0F19"/>
+            <path d="M14 28 L14 14 L28 14" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M86 28 L86 14 L72 14" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M14 72 L14 86 L28 86" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M86 72 L86 86 L72 86" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <text x="50" y="58" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#E2D4B7" text-anchor="middle" letter-spacing="1">
+              BFX
+            </text>
+          </svg>
+          <small style="color: #64748B; font-size: 11px;">Dark Profile Avatar</small>
+        </div>
+
+        <!-- Circular Avatar -->
+        <div class="icon-box">
+          <span>Circular Profile (LINE / Social)</span>
+          <svg width="84" height="84" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="50" fill="#0B0F19"/>
+            <circle cx="50" cy="50" r="44" stroke="#C5A880" stroke-width="1.2" fill="none"/>
+            <text x="50" y="58" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#E2D4B7" text-anchor="middle" letter-spacing="1">
+              BFX
+            </text>
+            <circle cx="50" cy="74" r="2.5" fill="#C5A880"/>
+          </svg>
+          <small style="color: #64748B; font-size: 11px;">LINE Official Account</small>
+        </div>
+
+        <!-- Light Squircle -->
+        <div class="icon-box">
+          <span>Light Squircle (Favicon / iOS)</span>
+          <svg width="84" height="84" viewBox="0 0 100 100">
+            <rect width="100" height="100" rx="22" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+            <path d="M14 28 L14 14 L28 14" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M86 28 L86 14 L72 14" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M14 72 L14 86 L28 86" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <path d="M86 72 L86 86 L72 86" stroke="#C5A880" stroke-width="2.5" fill="none"/>
+            <text x="50" y="58" font-family="'Plus Jakarta Sans', sans-serif" font-size="28" font-weight="900" fill="#0B0F19" text-anchor="middle" letter-spacing="1">
+              BFX
+            </text>
+          </svg>
+          <small style="color: #64748B; font-size: 11px;">Light App Icon</small>
+        </div>
+
+        <!-- Minimal Favicon 32x32 -->
+        <div class="icon-box">
+          <span>Browser Favicon (32x32)</span>
+          <svg width="48" height="48" viewBox="0 0 48 48">
+            <rect width="48" height="48" rx="10" fill="#0B0F19"/>
+            <text x="24" y="31" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="900" fill="#C5A880" text-anchor="middle">
+              FX
+            </text>
+          </svg>
+          <small style="color: #64748B; font-size: 11px;">Tab Favicon</small>
+        </div>
+      </div>
+
+      <!-- Real-World Website Navbar Preview -->
+      <div class="mockup-wrap">
+        <div class="mock-topbar">
+          <div class="mock-dots">
+            <div class="mock-dot dot-r"></div>
+            <div class="mock-dot dot-y"></div>
+            <div class="mock-dot dot-g"></div>
+          </div>
+          <div class="mock-url">https://bestfx.app/analytics</div>
+        </div>
+        <div class="mock-nav">
+          <div style="height: 34px;">
+            <img src="logo_concept3_gold.svg" alt="Concept 3 Gold in Navbar" style="height: 34px; width: auto;">
+          </div>
+          <div class="mock-links">
+            <span>Market Rates</span>
+            <span>BOT Intelligence</span>
+            <span>Threshold Alerts</span>
+            <span>Institutional API</span>
+          </div>
+          <div class="mock-cta">Client Terminal</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
