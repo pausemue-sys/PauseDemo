@@ -1,0 +1,11 @@
+requests>=2.31.0
+numpy>=1.26.0
+line-bot-sdk>=3.0.0
+
+# Webhook server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# PromptPay QR generation
+qrcode[pil]>=7.4.2
+Pillow>=10.0.0
